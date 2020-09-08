@@ -15,7 +15,6 @@ Ryhnäkäytännöt voi dokumentoida skriptin GPOraportti.ps1 avulla.
 # Skripti, joka tuottaa HTML-pohjaisen raportin ryhmäkäytännöistä
 
 # Kysytään käyttäjältä tiedoston nimi ja polku
-
 $Tiedosto = Read-Host -Prompt " Anna tiedoston polku ja nimi"
 
 # Luodaan kaikki GPO:t sisätltävä HTML-raportti ja tallennetaan se
